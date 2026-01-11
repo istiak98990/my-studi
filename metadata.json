@@ -1,0 +1,7 @@
+{
+  "name": "Copy of My daily plan",
+  "description": "A comprehensive productivity app for students and professionals featuring a daily activity logger, routine builder, A4 PDF export, and a library of educational resources.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
